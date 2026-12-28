@@ -1,0 +1,26 @@
+# Render hosting. Values marked "sync: false" are secrets: type them in the Render dashboard, never here.
+services:
+  - type: web
+    name: infinite-exped
+    runtime: node
+    region: singapore
+    plan: starter # the free plan blocks email and loses uploaded photos
+    buildCommand: npm run build:host
+    startCommand: npm start
+    healthCheckPath: /api/health
+    disk:
+      name: photos
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: UPLOAD_DIR, value: /var/data/uploads }
+      - { key: TRUST_PROXY, value: "1" }
+      - { key: JWT_SECRET, generateValue: true }
+      - { key: MONGODB_URI, sync: false }
+      - { key: ADMIN_EMAIL, sync: false }
+      - { key: ADMIN_PASSWORD, sync: false }
+      - { key: SMTP_USER, sync: false }
+      - { key: SMTP_PASS, sync: false }
+      - { key: MAIL_TO, sync: false }
+      - { key: MAIL_CC, sync: false }

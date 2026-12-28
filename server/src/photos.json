@@ -1,0 +1,772 @@
+{
+ "everest": [
+  {
+   "url": "/photos/everest_1.jpg",
+   "alt": "Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas",
+   "credit": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg"
+  },
+  {
+   "url": "/photos/everest_2.jpg",
+   "alt": "Sunset view of Everest",
+   "credit": "Nir B. Gurung",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg"
+  },
+  {
+   "url": "/photos/trekkers_5.jpg",
+   "alt": "Nepal - Sagamartha Trek - 186 - Khumbu Icefall (plus climbers) (497684556)",
+   "credit": "McKay Savage from London, UK",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nepal_-_Sagamartha_Trek_-_186_-_Khumbu_Icefall_(plus_climbers)_(497684556).jpg"
+  },
+  {
+   "url": "/photos/everest_4.jpg",
+   "alt": "Mount Pumori, Kala Patthar, Nepal, Himalayas",
+   "credit": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Pumori,_Kala_Patthar,_Nepal,_Himalayas.jpg"
+  }
+ ],
+ "abc": [
+  {
+   "url": "/photos/machha_1.jpg",
+   "alt": "Machhapuchhre or Fishtail Mountain 6,993 m (22,943 ft)- IMG 5246",
+   "credit": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Machhapuchhre_or_Fishtail_Mountain_6,993_m_(22,943_ft)-_IMG_5246.jpg"
+  },
+  {
+   "url": "/photos/abc_4.jpg",
+   "alt": "Annapurna Base Camp (4)",
+   "credit": "Bijaya2043",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp_(4).JPG"
+  },
+  {
+   "url": "/photos/abc_7.jpg",
+   "alt": "Annapurna Base Camp (7)",
+   "credit": "Bijaya2043",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Base_Camp_(7).JPG"
+  },
+  {
+   "url": "/photos/machha_5.jpg",
+   "alt": "Dense rhododendron forests with background of Machapuchare mountain",
+   "credit": "Aditya Pal",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Dense_rhododendron_forests_with_background_of_Machapuchare_mountain.jpg"
+  }
+ ],
+ "manaslu": [
+  {
+   "url": "/photos/manaslu_5.jpg",
+   "alt": "Manaslu",
+   "credit": "Gaiusmarius181",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manaslu.png"
+  },
+  {
+   "url": "/photos/manaslu_3.jpg",
+   "alt": "Manaslu range",
+   "credit": "Samdesherpa",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manaslu_range.jpg"
+  },
+  {
+   "url": "/photos/manaslu_2.jpg",
+   "alt": "Manaslu, from base camp trip",
+   "credit": "Ben Tubby",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manaslu,_from_base_camp_trip.jpg"
+  }
+ ],
+ "langtang": [
+  {
+   "url": "/photos/langtang_7.jpg",
+   "alt": "Kyanjin Gompa, Langtang",
+   "credit": "Bcd4e6",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kyanjin_Gompa,_Langtang.jpg"
+  },
+  {
+   "url": "/photos/langtang_0.jpg",
+   "alt": "Mt. Gangchempo 6387 m- Kyanjin Gompa Lantang Valley-IMG 2731",
+   "credit": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mt._Gangchempo_6387_m-_Kyanjin_Gompa_Lantang_Valley-IMG_2731.jpg"
+  },
+  {
+   "url": "/photos/langtang_5.jpg",
+   "alt": "Snow-capped Mountains and Houses at Kyanjin Gompa Rasuwa",
+   "credit": "Pustam.EGR",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Snow-capped_Mountains_and_Houses_at_Kyanjin_Gompa_Rasuwa.jpg"
+  }
+ ],
+ "mustang": [
+  {
+   "url": "/photos/mustang_0.jpg",
+   "alt": "Lomangthang",
+   "credit": "Nirojsedhai",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lomangthang.jpg"
+  },
+  {
+   "url": "/photos/mustang_5.jpg",
+   "alt": "Chörtens right outside the walled city of Lo Manthang (16004709352)",
+   "credit": "Jean-Marie Hullot from France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B6rtens_right_outside_the_walled_city_of_Lo_Manthang_(16004709352).jpg"
+  },
+  {
+   "url": "/photos/mustang_2.jpg",
+   "alt": "Inside the walled city of Lo Manthang (15988238142)",
+   "credit": "Jean-Marie Hullot from France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Inside_the_walled_city_of_Lo_Manthang_(15988238142).jpg"
+  },
+  {
+   "url": "/photos/mustang_7.jpg",
+   "alt": "Chörtens and ruins of old fortresses in Ghom (15867831270)",
+   "credit": "Jean-Marie Hullot from France",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ch%C3%B6rtens_and_ruins_of_old_fortresses_in_Ghom_(15867831270).jpg"
+  }
+ ],
+ "ama": [
+  {
+   "url": "/photos/ama_3.jpg",
+   "alt": "A beautiful glimpses of trekking in Everest Region",
+   "credit": "Paryataksarathi ( Sneha)",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_beautiful_glimpses_of_trekking_in_Everest_Region.jpg"
+  },
+  {
+   "url": "/photos/ama_6.jpg",
+   "alt": "Ama Dablam and the Himalayas, Mountains of Nepal",
+   "credit": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ama_Dablam_and_the_Himalayas,_Mountains_of_Nepal.jpg"
+  },
+  {
+   "url": "/photos/ama_4.jpg",
+   "alt": "Ama Dablam from Kala Patthar",
+   "credit": "Stefan",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ama_Dablam_from_Kala_Patthar.jpg"
+  }
+ ],
+ "island": [
+  {
+   "url": "/photos/island_4.jpg",
+   "alt": "Nepal - Island Peak - 023 - Island Peak summit headwall (497832551)",
+   "credit": "McKay Savage from London, UK",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nepal_-_Island_Peak_-_023_-_Island_Peak_summit_headwall_(497832551).jpg"
+  },
+  {
+   "url": "/photos/island_0.jpg",
+   "alt": "Island Peak Nepal",
+   "credit": "McKay Savage",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Island_Peak_Nepal.jpg"
+  }
+ ],
+ "mera": [
+  {
+   "url": "/photos/mera_5.jpg",
+   "alt": "Mera Peak Photowalk 10",
+   "credit": "Nabin K. Sapkota",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mera_Peak_Photowalk_10.jpg"
+  },
+  {
+   "url": "/photos/mera_4.jpg",
+   "alt": "Mera Peak Photowalk 09",
+   "credit": "Nabin K. Sapkota",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mera_Peak_Photowalk_09.jpg"
+  },
+  {
+   "url": "/photos/mera_2.jpg",
+   "alt": "Mera Peak Photowalk 08",
+   "credit": "Nabin K. Sapkota",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mera_Peak_Photowalk_08.jpg"
+  }
+ ],
+ "pokhara": [
+  {
+   "url": "/photos/pokhara_4.jpg",
+   "alt": "A fisherman in a boat in Phewa lake",
+   "credit": "Kushaltmg",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_fisherman_in_a_boat_in_Phewa_lake.jpg"
+  },
+  {
+   "url": "/photos/pokhara_5.jpg",
+   "alt": "Basundhara Park - panoramio (1)",
+   "credit": "Alexey Komarov",
+   "license": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Basundhara_Park_-_panoramio_(1).jpg"
+  },
+  {
+   "url": "/photos/chitwan_0.jpg",
+   "alt": "Rhino-Chitwan National Park",
+   "credit": "Keshavpandey46",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rhino-Chitwan_National_Park.jpg"
+  }
+ ],
+ "bhaktapur": [
+  {
+   "url": "/photos/bhaktapur_1.jpg",
+   "alt": "Bhaktapur Durbar Square (2 September 2026)",
+   "credit": "SristiAwasthi21",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_(2_September_2026).jpg"
+  },
+  {
+   "url": "/photos/bhaktapur_0.jpg",
+   "alt": "A Glimpse Through Time",
+   "credit": "Nikesh Tandukar",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Glimpse_Through_Time.jpg"
+  },
+  {
+   "url": "/photos/bhaktapur_3.jpg",
+   "alt": "Bhaktapur Durbar Square 041224 03",
+   "credit": "Goutam1962",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bhaktapur_Durbar_Square_041224_03.jpg"
+  }
+ ],
+ "para": [
+  {
+   "url": "/photos/pokhara_1.jpg",
+   "alt": "Arial view of Pokhara 03",
+   "credit": "Nirmal Dulal",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arial_view_of_Pokhara_03.jpg"
+  },
+  {
+   "url": "/photos/para_0.jpg",
+   "alt": "Paragliding at Nepal",
+   "credit": "Nirmal Dulal",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paragliding_at_Nepal.jpg"
+  }
+ ],
+ "raft": [
+  {
+   "url": "/photos/raft_6.jpg",
+   "alt": "त्रिशुली र राफ्टिङ",
+   "credit": "Saroj Pandey",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%81%E0%A4%B2%E0%A5%80_%E0%A4%B0_%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%99.jpg"
+  },
+  {
+   "url": "/photos/raft_5.jpg",
+   "alt": "Lets go raft",
+   "credit": "Paritosh chaudhary",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lets_go_raft.jpg"
+  }
+ ],
+ "poon": [
+  {
+   "url": "/photos/poon_2.jpg",
+   "alt": "Ghorepani poon hill trek",
+   "credit": "Nir gurung",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ghorepani_poon_hill_trek.jpg"
+  },
+  {
+   "url": "/photos/poon_4.jpg",
+   "alt": "Poon hill with Mt Dhaulagiri at the back",
+   "credit": "Pratik Rajkarnikar",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Poon_hill_with_Mt_Dhaulagiri_at_the_back.jpg"
+  }
+ ],
+ "chola": [
+  {
+   "url": "/photos/a_renjo_1.jpg",
+   "alt": "Everest and the Gokyo lake from Renjo La",
+   "credit": "Pitambergrg",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mt.Everest_%26_Gokyo_Lake_from_the_Renjo_La_Pass.jpg"
+  },
+  {
+   "url": "/photos/a_renjo_2.jpg",
+   "alt": "Prayer flags in the snow on Renjo La",
+   "credit": "Anuppanthi",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ranjo_la_pass_Everest_National_park.jpg"
+  },
+  {
+   "url": "/photos/b_gokyo_5.jpg",
+   "alt": "Trekkers crossing snow near Gokyo",
+   "credit": "Goutam1962",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Near_Gokyo_lake,Nepal.JPG"
+  }
+ ],
+ "gokyo": [
+  {
+   "url": "/photos/b_gokyo_1.jpg",
+   "alt": "Gokyo village beside the third lake",
+   "credit": "DARIO SEVERI",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gokyo_village_and_Lake_Dudh_Pokhari.jpg"
+  },
+  {
+   "url": "/photos/b_gokyo_6.jpg",
+   "alt": "Gokyo lakes and the Ngozumpa glacier",
+   "credit": "DARIO SEVERI",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gokyo_Lakes_and_Glacier.jpg"
+  },
+  {
+   "url": "/photos/b_gokyo_4.jpg",
+   "alt": "Cho Oyu above Gokyo",
+   "credit": "ShankarBanjara",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gokyo_01.JPG"
+  }
+ ],
+ "circuit": [
+  {
+   "url": "/photos/b_circuit_2.jpg",
+   "alt": "Prayer flags on Thorong La",
+   "credit": "Solundir",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Thorong_La_pass_april_2011.jpg"
+  },
+  {
+   "url": "/photos/b_annac_6.jpg",
+   "alt": "Annapurna range between Ledar and Thorong Phedi",
+   "credit": "travelwayoflife",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Annapurna_Range_between_Ledar_and_Thorong_Phedi.jpg"
+  },
+  {
+   "url": "/photos/b_annac_0.jpg",
+   "alt": "Yak at Ledar",
+   "credit": "travelwayoflife",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bos_grunniens_at_Letdar_on_Annapurna_Circuit.jpg"
+  },
+  {
+   "url": "/photos/b_manang_7.jpg",
+   "alt": "Old gate in the Manang valley",
+   "credit": "Greg Willis from Denver, CO, usa",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kani_(entrance_gate)_in_Manang_(4521532384).jpg"
+  }
+ ],
+ "mardi": [
+  {
+   "url": "/photos/a_mardi_4.jpg",
+   "alt": "Machapuchare above the lodges on the Mardi ridge",
+   "credit": "Aasish Shah",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:High_Camp_of_Mardi_Himal_Trek_07.jpg"
+  },
+  {
+   "url": "/photos/a_mardi_0.jpg",
+   "alt": "Yaks below Machapuchare",
+   "credit": "Rajan Karki",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Yaks_on_the_Mardi_Himal_trek.jpg"
+  },
+  {
+   "url": "/photos/a_mardi_1.jpg",
+   "alt": "Dawn on the Mardi ridge",
+   "credit": "Nir Bahadur Gurung",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mardi_himal_trek.jpg"
+  }
+ ],
+ "gosai": [
+  {
+   "url": "/photos/a_gosai_2.jpg",
+   "alt": "Gosaikunda lake",
+   "credit": "Sahilguraya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Gosaikunda_Lake.jpg"
+  },
+  {
+   "url": "/photos/a_gosai_1.jpg",
+   "alt": "Lakes below Lauribina La",
+   "credit": "Sangyam adventurer",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gosaikunda_lake-Langtang_National_Park.jpg"
+  },
+  {
+   "url": "/photos/a_gosai_0.jpg",
+   "alt": "Prayer flags in fresh snow at Gosaikunda",
+   "credit": "Sergey Pesterev",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lake_Gosaikunda.jpg"
+  }
+ ],
+ "tsum": [
+  {
+   "url": "/photos/a_tsum_0.jpg",
+   "alt": "Fields and river in the Tsum valley",
+   "credit": "Tsephu",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tsum_Valley.jpg"
+  },
+  {
+   "url": "/photos/a_tsum_1.jpg",
+   "alt": "Stone houses in Tsum",
+   "credit": "Sharadgurung7711",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:TsumValleyGorkha.jpg"
+  },
+  {
+   "url": "/photos/a_tsum_3.jpg",
+   "alt": "Tea by the fire in a Tsum kitchen",
+   "credit": "Global Lives Project",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Globallivesproject_Mingmar_Lama_2013_bod_Tsum_Valley_NP-GA_071_(16344521335).jpg"
+  }
+ ],
+ "kanch": [
+  {
+   "url": "/photos/a_kanch_1.jpg",
+   "alt": "Kanchenjunga",
+   "credit": "Nir gurung",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kanchnjunga.jpg"
+  },
+  {
+   "url": "/photos/a_kanch_0.jpg",
+   "alt": "North side of Kanchenjunga",
+   "credit": "Danielvandermaas",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kanchenjunga-north.jpg"
+  }
+ ],
+ "pikey": [
+  {
+   "url": "/photos/a_pikey_0.jpg",
+   "alt": "Prayer flags and the Himalaya from Pikey Peak",
+   "credit": "Nirojsedhai",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pikey_peak_top.jpg"
+  },
+  {
+   "url": "/photos/a_pikey_2.jpg",
+   "alt": "Ridges at sunrise from Pikey",
+   "credit": "Nirojsedhai",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Layers_of_hills_seen_from_Pikey_peak,_lower_solukhumbu.jpg"
+  },
+  {
+   "url": "/photos/a_pikey_3.jpg",
+   "alt": "First light near Pikey Peak",
+   "credit": "Sunuwargr",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:First_Light_over_the_Himalayas_from_Pikey_Peak,_Solukhumbu.jpg"
+  }
+ ],
+ "rara": [
+  {
+   "url": "/photos/a_rara_4.jpg",
+   "alt": "Rara Lake from above",
+   "credit": "Nirojsedhai",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rara_lake_and_kanjirowa.jpg"
+  },
+  {
+   "url": "/photos/a_rara_3.jpg",
+   "alt": "Clouds reflected in Rara Lake",
+   "credit": "scvishnu7, phuchche",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rara_lake_nepal.jpg"
+  },
+  {
+   "url": "/photos/a_rara_2.jpg",
+   "alt": "Rainbow over Rara Lake",
+   "credit": "Chandra Chakradhar",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rainbow_on_Rara_Lake.jpg"
+  }
+ ],
+ "climb": [
+  {
+   "url": "/photos/b_climb_3.jpg",
+   "alt": "Example photo: sport climbing on limestone",
+   "credit": "Maria Ly",
+   "license": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Climbing_in_Lei_Pi_Shan_-_Yangshuo,_China.jpg"
+  },
+  {
+   "url": "/photos/b_climb_5.jpg",
+   "alt": "Example photo: climber on a steep route",
+   "credit": "Merijane76",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:BBA8283.jpg"
+  }
+ ],
+ "cinema": [
+  {
+   "url": "/photos/c_night_0.jpg",
+   "alt": "Example photo: a lit tent under the Milky Way",
+   "credit": "Faisal.aashiq9",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Camping_under_the_trillion_stars_-_Milky_Way_Galaxy_over_Pakistan.jpg"
+  },
+  {
+   "url": "/photos/c_fire_0.jpg",
+   "alt": "Example photo: evening at a small camp",
+   "credit": "Joshua Tree National Park",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Campers_and_tent_underneath_a_night_sky_(49950611437).jpg"
+  }
+ ],
+ "canyon": [
+  {
+   "url": "/photos/b_canyon_2.jpg",
+   "alt": "Example photo: abseiling beside a waterfall",
+   "credit": "Krish Dulal",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Canyoning_NP.jpg"
+  },
+  {
+   "url": "/photos/b_canyon_5.jpg",
+   "alt": "Example photo: a canyoning group at the top of a fall",
+   "credit": "Arabsalam",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1os_Ecuador718.jpg"
+  }
+ ],
+ "bungee": [
+  {
+   "url": "/photos/a_bungee_2.jpg",
+   "alt": "Example photo: jump platform on another bridge in Nepal",
+   "credit": "Pujan",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Last_resort_nepal_bridge.JPG"
+  },
+  {
+   "url": "/photos/a_bungee_0.jpg",
+   "alt": "Example photo: suspension bridge used for bungee in Nepal",
+   "credit": "No Lands Too Foreign",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bungee_Jump,_The_Last_Resort,_Nepal.jpg"
+  }
+ ],
+ "zip": [
+  {
+   "url": "/photos/b_zip_6.jpg",
+   "alt": "Example photo: getting ready on a zipline platform",
+   "credit": "Schwede66",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cashmere_Valley_015.jpg"
+  },
+  {
+   "url": "/photos/b_zip_3.jpg",
+   "alt": "Example photo: riding a seated zipline",
+   "credit": "Bobo Boom",
+   "license": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Crazy_people_(10001123225).jpg"
+  }
+ ],
+ "mtb": [
+  {
+   "url": "/photos/b_mtb_6.jpg",
+   "alt": "Example photo: riding a forest track",
+   "credit": "Lasse Enevoldsen",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_forest_ride.jpg"
+  },
+  {
+   "url": "/photos/b_mtb_3.jpg",
+   "alt": "Example photo: mountain bikers on rocky ground",
+   "credit": "Shane T. McCoy",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:10K_mountain_bike_race_over_rough_terrain.jpg"
+  }
+ ],
+ "kayak": [
+  {
+   "url": "/photos/a_phewa_0.jpg",
+   "alt": "Kayakers on Phewa Lake, Pokhara",
+   "credit": "Supradai",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fewa_lake_pokhara_kayaking.jpg"
+  },
+  {
+   "url": "/photos/pokhara_4.jpg",
+   "alt": "A fisherman in a boat in Phewa lake",
+   "credit": "Kushaltmg",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:A_fisherman_in_a_boat_in_Phewa_lake.jpg"
+  }
+ ],
+ "shivapuri": [
+  {
+   "url": "/photos/a_shivapuri_2.jpg",
+   "alt": "Forest road in Shivapuri Nagarjun National Park",
+   "credit": "Ricky Partel",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nagarjun-_shivapuri_national_park_20190316_151226.jpg"
+  },
+  {
+   "url": "/photos/a_shivapuri_0.jpg",
+   "alt": "Water spout near Bagdwar, Shivapuri",
+   "credit": "pratap baniya",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Near_BaagDwar_@_Shivapuri_National_Park.jpg"
+  }
+ ],
+ "kali": [
+  {
+   "url": "/photos/raft_5.jpg",
+   "alt": "Example photo: rafting a rapid",
+   "credit": "Paritosh chaudhary",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lets_go_raft.jpg"
+  },
+  {
+   "url": "/photos/raft_6.jpg",
+   "alt": "Example photo: rafting in Nepal",
+   "credit": "Saroj Pandey",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%B6%E0%A5%81%E0%A4%B2%E0%A5%80_%E0%A4%B0_%E0%A4%B0%E0%A4%BE%E0%A4%AB%E0%A5%8D%E0%A4%9F%E0%A4%BF%E0%A4%99.jpg"
+  }
+ ],
+ "janakpur": [
+  {
+   "url": "/photos/janakpur_1.jpg",
+   "alt": "Janaki Mandir in Janakpur lit up at night",
+   "credit": "Ajit17yadav",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Janaki_temple_janakpur.jpg"
+  }
+ ],
+ "lumbini": [
+  {
+   "url": "/photos/lumbini_1.jpg",
+   "alt": "Maya Devi Temple and the Ashoka pillar, Lumbini",
+   "credit": "Shadow Ayush",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Maya_Devi_Temple_and_Ashoka_Pillar,_Lumbini,_Rupandehi,_Nepal.jpg"
+  },
+  {
+   "url": "/photos/lumbini_2.jpg",
+   "alt": "World Peace Pagoda, Lumbini",
+   "credit": "Pnabin61",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:World_Peace_Pagoda,_Lumbini,_Nepal.jpg"
+  }
+ ],
+ "bandipur": [
+  {
+   "url": "/photos/bandipur_1.jpg",
+   "alt": "Bandipur on its hillside",
+   "credit": "Bijay Chaurasia",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bandipur,_Nepal-WLV-1911.jpg"
+  }
+ ],
+ "ilam": [
+  {
+   "url": "/photos/ilam_1.jpg",
+   "alt": "Tea gardens in Ilam under cloud",
+   "credit": "Pravinchapagain",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ilam_tea_garden.jpg"
+  }
+ ],
+ "muktinath": [
+  {
+   "url": "/photos/muktinath_2.jpg",
+   "alt": "Muktinath temple and its two pools",
+   "credit": "Faj2323",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Muktinath_Temple_(1).jpg"
+  },
+  {
+   "url": "/photos/muktinath_1.jpg",
+   "alt": "Pilgrims at Muktinath temple",
+   "credit": "Subash Khatiwada",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:At_Muktinath_Temple_by_Subash_Khatiwada.jpg"
+  }
+ ],
+ "pashupati": [
+  {
+   "url": "/photos/pashupati_2.jpg",
+   "alt": "Evening aarti at Pashupatinath temple",
+   "credit": "Chainwit",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:2023_January_night_aarti_at_Pashupatinath_Temple,_Kathmandu_02.jpg"
+  },
+  {
+   "url": "/photos/pashupati_1.jpg",
+   "alt": "White shrines beside the Bagmati at Pashupatinath",
+   "credit": "Jan Kranendonk",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pashupatinath_temple_in_Kathmandu.jpg"
+  }
+ ],
+ "manakamana": [
+  {
+   "url": "/photos/manakamana_1.jpg",
+   "alt": "Manakamana temple and its golden roofs",
+   "credit": "Rajesh Dhungana",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Manakamana_Temple_Mankamana_Gorkha_Nepal_Rajesh_Dhungana_(15).jpg"
+  }
+ ],
+ "boudha": [
+  {
+   "url": "/photos/boudha_1.jpg",
+   "alt": "Boudhanath stupa with prayer flags",
+   "credit": "Vyacheslav Argenberg",
+   "license": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Boudhanath,_Kathmandu,_Nepal.jpg"
+  },
+  {
+   "url": "/photos/dhulikhel_1.jpg",
+   "alt": "Namobuddha monastery",
+   "credit": "Nirmal Dulal",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gumba_at_Namobuddha_1.JPG"
+  }
+ ],
+ "rice": [
+  {
+   "url": "/photos/rice_1.jpg",
+   "alt": "Green rice terraces at Panauti",
+   "credit": "Shadow Ayush",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Paddy_fields,_Panauti.jpg"
+  }
+ ],
+ "tihar": [
+  {
+   "url": "/photos/tihar_1.jpg",
+   "alt": "Lighting oil lamps for Tihar",
+   "credit": "Mithunkunwar9",
+   "license": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Sister_lighting_traditional_lamp_during_Tihar_festival.jpg"
+  }
+ ],
+ "dhulikhel": [
+  {
+   "url": "/photos/dhulikhel_1.jpg",
+   "alt": "Namobuddha monastery",
+   "credit": "Nirmal Dulal",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Gumba_at_Namobuddha_1.JPG"
+  }
+ ]
+}
