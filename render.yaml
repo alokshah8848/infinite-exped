@@ -4,17 +4,14 @@ services:
     name: infinite-exped
     runtime: node
     region: singapore
-    plan: starter # the free plan blocks email and loses uploaded photos
+    plan: free # sleeps after 15 quiet minutes, blocks email and loses uploaded photos. For the real launch use starter and add the disk below
     buildCommand: npm run build:host
     startCommand: npm start
     healthCheckPath: /api/health
-    disk:
-      name: photos
-      mountPath: /var/data
-      sizeGB: 1
+    # disk: { name: photos, mountPath: /var/data, sizeGB: 1 } # paid plans only; also set UPLOAD_DIR to /var/data/uploads
     envVars:
       - { key: NODE_VERSION, value: "22" }
-      - { key: UPLOAD_DIR, value: /var/data/uploads }
+      - { key: HIDE_FROM_SEARCH, value: "1" } # remove at the real launch
       - { key: TRUST_PROXY, value: "1" }
       - { key: JWT_SECRET, generateValue: true }
       - { key: MONGODB_URI, sync: false }

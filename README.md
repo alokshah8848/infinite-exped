@@ -41,7 +41,7 @@ Security checks live in `server/test/security.test.js` and run with `npm test`.
 - `npm --prefix server run seed` (with the site stopped): adds new sample trips and refreshes ones you have not edited
 
 ## Before launch
-0. `render.yaml` describes the hosting on Render: one paid web service with a small disk for uploaded photos. The database is MongoDB Atlas.
+0. `render.yaml` describes the hosting on Render: one free web service for showing the site; its comments say what to change for the real launch. The database is MongoDB Atlas.
    Enquiries are emailed when `SMTP_USER`, `SMTP_PASS` (a Gmail app password), `MAIL_TO` and `MAIL_CC` are set.
 1. Replace sample prices and check every itinerary, permit and inclusion.
 2. Add phone, email and address under Admin, Contact details.
